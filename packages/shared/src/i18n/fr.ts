@@ -1474,7 +1474,6 @@ export const fr = {
       edit: "Modifier les couleurs",
       import: "Importer",
       export: "Exporter",
-      exportManifest: "Exporter le paquet de thème",
       reset: "Rétablir les valeurs par défaut",
       name: "Nom du thème",
       background: "Arrière-plan",
@@ -1591,8 +1590,6 @@ export const fr = {
       version: "Version",
       source: "Source",
       installedAt: "Installé le",
-      downloads: "Téléchargements",
-      updatedAt: "Mis à jour",
       author: "Auteur",
       category: "Catégorie",
       networkHosts: "Sites web déclarés (métadonnées héritées)"
@@ -1649,15 +1646,6 @@ export const fr = {
       installed: "Installée",
       official: "Officiel",
       installFromUrl: "Installer via URL",
-      downloadsCount: "{{count}} téléchargements",
-      updatedRelative: "Mis à jour {{time}}",
-      updatedJustNow: "Mis à jour à l’instant",
-      sortLabel: "Trier les plugins",
-      sort: {
-        default: "Par défaut",
-        downloads: "Plus téléchargés",
-        updated: "Mis à jour récemment",
-      },
     },
     toolbar: {
       open: "Plugins",
